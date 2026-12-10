@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "page": {
+    "background": "#0e0f14",
+    "background2": ""
+  },
+  "modal": {
+    "background": "#171a23",
+    "color": "#ffffff"
+  },
+  "title": {
+    "text": "",
+    "font": "Inter",
+    "size": 30,
+    "color": "#ffffff",
+    "align": "center"
+  },
+  "subtitle": {
+    "enabled": false,
+    "text": "",
+    "font": "Inter",
+    "size": 16,
+    "color": "#aab0bf",
+    "align": "center"
+  },
+  "buttonStyle": {
+    "font": "Inter",
+    "size": 16,
+    "color": "#ffffff",
+    "background": "#272c3a",
+    "border": "",
+    "radius": 14
+  },
+  "buttons": [],
+  "footer": {
+    "enabled": false,
+    "text": "",
+    "font": "Inter",
+    "size": 13,
+    "color": "#717789",
+    "align": "center"
+  }
+}
