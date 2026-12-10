@@ -2,14 +2,16 @@
   "version": 1,
   "page": {
     "background": "#0e0f14",
-    "background2": ""
+    "background2": "",
+    "image": "bg-c23e6478462b.webp",
+    "overlay": 30
   },
   "modal": {
     "background": "#171a23",
     "color": "#ffffff"
   },
   "title": {
-    "text": "",
+    "text": "TEST",
     "font": "Inter",
     "size": 30,
     "color": "#ffffff",
@@ -27,11 +29,18 @@
     "font": "Inter",
     "size": 16,
     "color": "#ffffff",
-    "background": "#272c3a",
+    "background": "#d1239a",
     "border": "",
     "radius": 14
   },
-  "buttons": [],
+  "buttons": [
+    {
+      "id": "nn2f8zn8j42",
+      "type": "link",
+      "label": "test",
+      "url": "https://www.google.com/"
+    }
+  ],
   "footer": {
     "enabled": false,
     "text": "",
