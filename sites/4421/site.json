@@ -12,9 +12,9 @@
     "color": "#ffffff"
   },
   "title": {
-    "text": "ДОБРЫЙ АПТЕКАРЬ!",
+    "text": "ДОБРЫЙ АПТЕКАРЬ",
     "font": "Inter",
-    "size": 29,
+    "size": 31,
     "color": "#ffffff",
     "align": "center"
   },
@@ -28,18 +28,18 @@
   },
   "buttonStyle": {
     "font": "Inter",
-    "size": 16,
+    "size": 12,
     "color": "#ffffff",
     "background": "#272c3a",
     "border": "",
-    "radius": 13
+    "radius": 11
   },
   "buttons": [
     {
       "id": "ph72zr99mcz",
       "type": "link",
       "label": "ОПЕРАТОР",
-      "url": "https://nzt.pics/9c8mGW"
+      "url": ""
     },
     {
       "id": "3c3j4bu6qio",
