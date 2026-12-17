@@ -28,7 +28,7 @@
   },
   "buttonStyle": {
     "font": "Inter",
-    "size": 32,
+    "size": 16,
     "color": "#ffffff",
     "background": "#272c3a",
     "border": "",
