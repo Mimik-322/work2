@@ -12,7 +12,7 @@
     "color": "#ffffff"
   },
   "title": {
-    "text": "Заголовок",
+    "text": "КОНТАКТЫ",
     "font": "Inter",
     "size": 30,
     "color": "#ffffff",
@@ -34,7 +34,50 @@
     "border": "",
     "radius": 14
   },
-  "buttons": [],
+  "buttons": [
+    {
+      "id": "d0bdk5719ch",
+      "type": "link",
+      "label": "ОПЕРАТОР",
+      "url": "https://nzt.pics/hnu9Eg"
+    },
+    {
+      "id": "688pr63dzos",
+      "type": "link",
+      "label": "BOT CARD",
+      "url": "https://nzt.pics/FrVaNK"
+    },
+    {
+      "id": "r642lzgx1ge",
+      "type": "link",
+      "label": "MERCH BOT",
+      "url": "https://nzt.pics/bFpGqd"
+    },
+    {
+      "id": "79hycjinaza",
+      "type": "link",
+      "label": "ТЕХПОДДЕРЖКА",
+      "url": "https://nzt.pics/pyB0xf"
+    },
+    {
+      "id": "keyevyqjca6",
+      "type": "link",
+      "label": "КАНАЛ",
+      "url": "https://nzt.pics/kIFuJc"
+    },
+    {
+      "id": "u5b2vy66e2q",
+      "type": "link",
+      "label": "РАБОТА",
+      "url": "https://nzt.pics/mJSF3e"
+    },
+    {
+      "id": "40tjpjq2f6o",
+      "type": "link",
+      "label": "Обход блокировки ТГ",
+      "url": "https://nzt.pics/rdvtti"
+    }
+  ],
   "footer": {
     "enabled": false,
     "text": "",
