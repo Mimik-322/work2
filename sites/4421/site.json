@@ -12,9 +12,9 @@
     "color": "#ffffff"
   },
   "title": {
-    "text": "Заголовок",
+    "text": "ДОБРЫЙ АПТЕКАРЬ!",
     "font": "Inter",
-    "size": 30,
+    "size": 29,
     "color": "#ffffff",
     "align": "center"
   },
@@ -22,7 +22,7 @@
     "enabled": false,
     "text": "",
     "font": "Inter",
-    "size": 16,
+    "size": 23,
     "color": "#aab0bf",
     "align": "center"
   },
@@ -32,9 +32,64 @@
     "color": "#ffffff",
     "background": "#272c3a",
     "border": "",
-    "radius": 14
+    "radius": 13
   },
-  "buttons": [],
+  "buttons": [
+    {
+      "id": "ph72zr99mcz",
+      "type": "link",
+      "label": "ОПЕРАТОР",
+      "url": "https://nzt.pics/9c8mGW"
+    },
+    {
+      "id": "3c3j4bu6qio",
+      "type": "link",
+      "label": "САПОРТ",
+      "url": "https://nzt.pics/TfDI6a"
+    },
+    {
+      "id": "6inwsj9bybf",
+      "type": "link",
+      "label": "БОТ КАРТА 1",
+      "url": "https://nzt.pics/7RfTky"
+    },
+    {
+      "id": "d9j1hca6op3",
+      "type": "link",
+      "label": "БОТ КАРТА 2",
+      "url": "https://nzt.pics/oHUMAn"
+    },
+    {
+      "id": "7mehrssk3nx",
+      "type": "link",
+      "label": "РАБОТА 10:00-22:00",
+      "url": "https://nzt.pics/vFkE7q"
+    },
+    {
+      "id": "8lty46adzxg",
+      "type": "link",
+      "label": "РАБОТА 22:00-10:00",
+      "url": "https://nzt.pics/VLnAEC"
+    },
+    {
+      "id": "hrwvhry88h2",
+      "type": "link",
+      "label": "Обход блокировки ТГ",
+      "url": "https://telegra.ph/Obhod-blokirovok-Telegrama-03-19-2"
+    },
+    {
+      "id": "2trmkm81f1y",
+      "type": "link",
+      "label": "БАР ЧАТ ДЛЯ ВСЕХ",
+      "url": "https://nzt.pics/JGVaOd"
+    },
+    {
+      "id": "nsj5sakzxe2",
+      "type": "link",
+      "label": "КАНАЛ",
+      "url": "https://nzt.pics/VGRZTw"
+    }
+  ],
   "footer": {
     "enabled": false,
     "text": "",
