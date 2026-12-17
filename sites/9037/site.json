@@ -12,7 +12,7 @@
     "color": "#ffffff"
   },
   "title": {
-    "text": "Заголовок",
+    "text": "ДОБРЫЙ АПТЕКАРЬ",
     "font": "Inter",
     "size": 30,
     "color": "#ffffff",
@@ -34,7 +34,62 @@
     "border": "",
     "radius": 14
   },
-  "buttons": [],
+  "buttons": [
+    {
+      "id": "1qm6hu3if9a",
+      "type": "link",
+      "label": "ОПЕРАТОР",
+      "url": "https://nzt.pics/9c8mGW"
+    },
+    {
+      "id": "ptpq0x0mtwx",
+      "type": "link",
+      "label": "САПОРТ",
+      "url": "https://nzt.pics/TfDI6a"
+    },
+    {
+      "id": "7zc13ur4le2",
+      "type": "link",
+      "label": "БОТ КАРТА 1",
+      "url": "https://nzt.pics/7RfTky"
+    },
+    {
+      "id": "kkihnhp8vsm",
+      "type": "link",
+      "label": "БОТ КАРТА 2 ",
+      "url": "https://nzt.pics/oHUMAn"
+    },
+    {
+      "id": "l2ouncoh37g",
+      "type": "link",
+      "label": "РАБОТА 10:00-22:00",
+      "url": "https://nzt.pics/vFkE7q"
+    },
+    {
+      "id": "6a30wnqgvzi",
+      "type": "link",
+      "label": "РАБОТА 22:00-10:00",
+      "url": "https://nzt.pics/JGVaOd"
+    },
+    {
+      "id": "q5xium0d68p",
+      "type": "link",
+      "label": "Обход блокировки ТГ ",
+      "url": "https://telegra.ph/Obhod-blokirovok-Telegrama-03-19-2"
+    },
+    {
+      "id": "sfixsf35ev1",
+      "type": "link",
+      "label": "БАР ЧАТ ДЛЯ ВСЕХ",
+      "url": "https://nzt.pics/JGVaOd"
+    },
+    {
+      "id": "6rtngcdft2q",
+      "type": "link",
+      "label": "КАНАЛ",
+      "url": "https://nzt.pics/VGRZTw"
+    }
+  ],
   "footer": {
     "enabled": false,
     "text": "",
