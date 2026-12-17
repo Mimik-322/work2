@@ -14,7 +14,7 @@
   "title": {
     "text": "КОНТАКТЫ",
     "font": "Inter",
-    "size": 30,
+    "size": 32,
     "color": "#ffffff",
     "align": "center"
   },
@@ -28,11 +28,11 @@
   },
   "buttonStyle": {
     "font": "Inter",
-    "size": 16,
+    "size": 18,
     "color": "#ffffff",
     "background": "#272c3a",
     "border": "",
-    "radius": 14
+    "radius": 20
   },
   "buttons": [
     {
