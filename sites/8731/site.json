@@ -3,8 +3,8 @@
   "page": {
     "background": "#0e0f14",
     "background2": "",
-    "image": "",
-    "overlay": 30,
+    "image": "bg-dd8f427b64a7.webp",
+    "overlay": 40,
     "valign": "center"
   },
   "modal": {
@@ -12,8 +12,8 @@
     "color": "#ffffff"
   },
   "title": {
-    "text": "",
-    "font": "Inter",
+    "text": "БЕЛОМОКАНАЛ ШОП",
+    "font": "Press Start 2P",
     "size": 30,
     "color": "#ffffff",
     "align": "center"
@@ -34,7 +34,50 @@
     "border": "",
     "radius": 14
   },
-  "buttons": [],
+  "buttons": [
+    {
+      "id": "kvh8xw73881",
+      "type": "link",
+      "label": "Оператор Продаж",
+      "url": "https://t.me/belomorkanal"
+    },
+    {
+      "id": "53iat4uk52e",
+      "type": "link",
+      "label": "Саппорт",
+      "url": "https://t.me/BLM_SPRT"
+    },
+    {
+      "id": "x8862qpw9h7",
+      "type": "link",
+      "label": "БОТ Гермес",
+      "url": "https://t.me/BLM_SPRT"
+    },
+    {
+      "id": "5epjcmad4pe",
+      "type": "link",
+      "label": "БОТ Мерч",
+      "url": "https://t.me/MERCHATA_BOT"
+    },
+    {
+      "id": "msi9duzlmw2",
+      "type": "link",
+      "label": "Чат",
+      "url": "https://t.me/+EZi89_qBaRtlYmJk"
+    },
+    {
+      "id": "1sjl3li47lw",
+      "type": "link",
+      "label": "Новости",
+      "url": "https://t.me/+hkyXj2H119cwMDg0"
+    },
+    {
+      "id": "jxjh3z43tl0",
+      "type": "link",
+      "label": "Заработай",
+      "url": "https://t.me/belomorwork"
+    }
+  ],
   "footer": {
     "enabled": false,
     "text": "",
