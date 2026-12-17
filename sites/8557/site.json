@@ -2,17 +2,20 @@
   "version": 1,
   "page": {
     "background": "#0e0f14",
-    "background2": ""
+    "background2": "",
+    "image": "bg-fa3da5d16652.webp",
+    "overlay": 40,
+    "valign": "bottom"
   },
   "modal": {
     "background": "#171a23",
-    "color": "#ffffff"
+    "color": "#f228b6"
   },
   "title": {
-    "text": "",
+    "text": "НЕКИСЛЫЙ ПЛЮЩ",
     "font": "Inter",
-    "size": 30,
-    "color": "#ffffff",
+    "size": 32,
+    "color": "#e3ee11",
     "align": "center"
   },
   "subtitle": {
@@ -25,13 +28,44 @@
   },
   "buttonStyle": {
     "font": "Inter",
-    "size": 16,
+    "size": 19,
     "color": "#ffffff",
-    "background": "#272c3a",
-    "border": "",
-    "radius": 14
+    "background": "#00cc00",
+    "border": "#ffff00",
+    "radius": 19
   },
-  "buttons": [],
+  "buttons": [
+    {
+      "id": "qlcayshbvz3",
+      "type": "link",
+      "label": "ОПЕРАТОР",
+      "url": "https://nzt.pics/BVLCcv"
+    },
+    {
+      "id": "oc0vzdxaxap",
+      "type": "link",
+      "label": "БОТ",
+      "url": "https://nzt.pics/puSWNp"
+    },
+    {
+      "id": "tvip9rr5ym0",
+      "type": "link",
+      "label": "ТЕХПОДДЕРЖКА",
+      "url": "https://nzt.pics/JJCmO1"
+    },
+    {
+      "id": "jon0x70czq8",
+      "type": "link",
+      "label": "РАБОТА",
+      "url": "https://nzt.pics/facCN8"
+    },
+    {
+      "id": "yui3aci60qy",
+      "type": "link",
+      "label": "ИНФОКАНАЛ",
+      "url": "https://nzt.pics/wmokEv"
+    }
+  ],
   "footer": {
     "enabled": false,
     "text": "",
