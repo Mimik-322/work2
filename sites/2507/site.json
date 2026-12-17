@@ -3,8 +3,8 @@
   "page": {
     "background": "#0e0f14",
     "background2": "",
-    "image": "",
-    "overlay": 30,
+    "image": "bg-832a4e521ee7.webp",
+    "overlay": 60,
     "valign": "center"
   },
   "modal": {
@@ -12,8 +12,8 @@
     "color": "#ffffff"
   },
   "title": {
-    "text": "",
-    "font": "Inter",
+    "text": "BELUGA SHOP",
+    "font": "Russo One",
     "size": 30,
     "color": "#ffffff",
     "align": "center"
@@ -28,13 +28,56 @@
   },
   "buttonStyle": {
     "font": "Inter",
-    "size": 16,
+    "size": 18,
     "color": "#ffffff",
     "background": "#272c3a",
     "border": "",
     "radius": 14
   },
-  "buttons": [],
+  "buttons": [
+    {
+      "id": "p8jmimv2pmf",
+      "type": "link",
+      "label": "Оператор Продаж",
+      "url": "https://t.me/beluga1"
+    },
+    {
+      "id": "oushb3mobbk",
+      "type": "link",
+      "label": "Саппорт",
+      "url": "https://t.me/SAPP_BEL24"
+    },
+    {
+      "id": "lkvawdj4qmg",
+      "type": "link",
+      "label": "Бот Гермес",
+      "url": "https://t.me/Blgzapas_BOT"
+    },
+    {
+      "id": "1nsnyx27rzo",
+      "type": "link",
+      "label": "Бот Мерч",
+      "url": "https://t.me/KinG_BelugA_CASINO_bot"
+    },
+    {
+      "id": "2bzikx0pj51",
+      "type": "link",
+      "label": "Чат",
+      "url": "https://t.me/+PcgP_ApwXUszNGM8"
+    },
+    {
+      "id": "c0xm4lxfaz5",
+      "type": "link",
+      "label": "Новости",
+      "url": "https://t.me/+wyj3RKq5-9o2NmM0"
+    },
+    {
+      "id": "a2obj4ibtak",
+      "type": "link",
+      "label": "ЗАРАБОТАТЬ",
+      "url": "https://t.me/pluhee"
+    }
+  ],
   "footer": {
     "enabled": false,
     "text": "",
