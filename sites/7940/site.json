@@ -76,6 +76,26 @@
       "type": "link",
       "label": "გაცვლა / Exchange Bit Geo",
       "url": "https://dwq.one/oWK1BO"
+    },
+    {
+      "id": "ywnmzz12w0i",
+      "type": "modal",
+      "label": "გამყიდველი / Seller",
+      "title": "",
+      "buttons": [
+        {
+          "id": "73vd8j3l13u",
+          "type": "link",
+          "label": "გამყიდველი / Seller",
+          "url": "https://dwq.one/O8WHK9"
+        },
+        {
+          "id": "8ukrbekskwl",
+          "type": "link",
+          "label": "ოპერატორი / Operator",
+          "url": "https://dwq.one/2qMhCg"
+        }
+      ]
     }
   ],
   "footer": {
