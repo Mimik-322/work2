@@ -20,10 +20,10 @@
   },
   "subtitle": {
     "enabled": true,
-    "text": "simply the best",
-    "font": "PT Serif",
-    "size": 16,
-    "color": "#000000",
+    "text": "უბრალოდ საუკეთესო",
+    "font": "Caveat",
+    "size": 14,
+    "color": "#ffffff",
     "align": "center"
   },
   "buttonStyle": {
