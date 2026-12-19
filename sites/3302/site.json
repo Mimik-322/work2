@@ -2,43 +2,80 @@
   "version": 1,
   "page": {
     "background": "#0e0f14",
-    "background2": "",
-    "image": "bg-c23e6478462b.webp",
-    "overlay": 30
+    "background2": "#1d2340",
+    "image": "bg-8f91244cb55a.webp",
+    "overlay": 30,
+    "valign": "center"
   },
   "modal": {
     "background": "#171a23",
     "color": "#ffffff"
   },
   "title": {
-    "text": "TEST",
-    "font": "Inter",
-    "size": 30,
+    "text": "Adjika Shop",
+    "font": "Playfair Display",
+    "size": 43,
     "color": "#ffffff",
     "align": "center"
   },
   "subtitle": {
-    "enabled": false,
-    "text": "",
-    "font": "Inter",
+    "enabled": true,
+    "text": "simply the best",
+    "font": "PT Serif",
     "size": 16,
-    "color": "#aab0bf",
+    "color": "#000000",
     "align": "center"
   },
   "buttonStyle": {
-    "font": "Inter",
-    "size": 16,
+    "font": "Open Sans",
+    "size": 18,
     "color": "#ffffff",
     "background": "#d1239a",
     "border": "",
-    "radius": 14
+    "radius": 40
   },
   "buttons": [
     {
       "id": "nn2f8zn8j42",
       "type": "link",
-      "label": "test",
-      "url": "https://www.google.com/"
+      "label": "ოპერატორი / Operator",
+      "url": "https://dwq.one/ougM8S"
+    },
+    {
+      "id": "548wjrec2cv",
+      "type": "link",
+      "label": "მხარდაჭერა / Support",
+      "url": "https://dwq.one/NtWQk5"
+    },
+    {
+      "id": "4c92oy5i4dq",
+      "type": "link",
+      "label": "ახალი ბოტი / New Bot ",
+      "url": "https://dwq.one/HKJvfI"
+    },
+    {
+      "id": "2yj69ug769c",
+      "type": "link",
+      "label": "ბოტ 24/7 / Bot 24/7",
+      "url": "https://dwq.one/1amcyC"
+    },
+    {
+      "id": "kcfkht3x7vd",
+      "type": "link",
+      "label": "ჩანელი / Channel",
+      "url": "https://dwq.one/lgFB6V"
+    },
+    {
+      "id": "pv45o6j99z3",
+      "type": "link",
+      "label": "სამუშაო / Work",
+      "url": "https://dwq.one/mV0cg9"
+    },
+    {
+      "id": "illb5wbhchc",
+      "type": "link",
+      "label": "გაცვლა / Exchange Bit Geo",
+      "url": "https://dwq.one/o3hha8"
     }
   ],
   "footer": {
