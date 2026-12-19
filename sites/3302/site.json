@@ -36,10 +36,24 @@
   },
   "buttons": [
     {
-      "id": "nn2f8zn8j42",
-      "type": "link",
-      "label": "ოპერატორი / Operator",
-      "url": "https://dwq.one/ougM8S"
+      "id": "h1ejsq265ao",
+      "type": "modal",
+      "label": "გამყიდველი / Seller",
+      "title": "",
+      "buttons": [
+        {
+          "id": "76rqkn1liuy",
+          "type": "link",
+          "label": "გამყიდველი / Seller",
+          "url": "https://dwq.one/Us0NhN"
+        },
+        {
+          "id": "pp20apahlew",
+          "type": "link",
+          "label": "ოპერატორი / Operator",
+          "url": "https://dwq.one/ougM8S"
+        }
+      ]
     },
     {
       "id": "548wjrec2cv",
@@ -48,16 +62,24 @@
       "url": "https://dwq.one/NtWQk5"
     },
     {
-      "id": "4c92oy5i4dq",
-      "type": "link",
-      "label": "ახალი ბოტი / New Bot ",
-      "url": "https://dwq.one/HKJvfI"
-    },
-    {
-      "id": "2yj69ug769c",
-      "type": "link",
-      "label": "ბოტ 24/7 / Bot 24/7",
-      "url": "https://dwq.one/1amcyC"
+      "id": "k8x6bry9ets",
+      "type": "modal",
+      "label": "ბოტები 24/7 / Bots 24/7",
+      "title": "",
+      "buttons": [
+        {
+          "id": "rxi1zek3hci",
+          "type": "link",
+          "label": "ახალი ბოტი / New Bot ",
+          "url": "https://dwq.one/HKJvfI"
+        },
+        {
+          "id": "48eprxszjcc",
+          "type": "link",
+          "label": "ბოტ 24/7 / Bot 24/7",
+          "url": "https://dwq.one/1amcyC"
+        }
+      ]
     },
     {
       "id": "kcfkht3x7vd",
