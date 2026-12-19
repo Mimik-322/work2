@@ -2,36 +2,82 @@
   "version": 1,
   "page": {
     "background": "#0e0f14",
-    "background2": ""
+    "background2": "",
+    "image": "bg-0ea597dd592a.webp",
+    "overlay": 30,
+    "valign": "center"
   },
   "modal": {
     "background": "#171a23",
     "color": "#ffffff"
   },
   "title": {
-    "text": "",
-    "font": "Inter",
-    "size": 30,
+    "text": "Adjika Shop",
+    "font": "Playfair Display",
+    "size": 43,
     "color": "#ffffff",
     "align": "center"
   },
   "subtitle": {
-    "enabled": false,
-    "text": "",
-    "font": "Inter",
+    "enabled": true,
+    "text": "simply the best",
+    "font": "PT Serif",
     "size": 16,
-    "color": "#aab0bf",
+    "color": "#000000",
     "align": "center"
   },
   "buttonStyle": {
-    "font": "Inter",
-    "size": 16,
+    "font": "Open Sans",
+    "size": 18,
     "color": "#ffffff",
-    "background": "#272c3a",
+    "background": "#d1239a",
     "border": "",
-    "radius": 14
+    "radius": 40
   },
-  "buttons": [],
+  "buttons": [
+    {
+      "id": "fawdeed76fz",
+      "type": "link",
+      "label": "ოპერატორი / Operator",
+      "url": "https://dwq.one/2qMhCg"
+    },
+    {
+      "id": "vpkor3n28vd",
+      "type": "link",
+      "label": "მხარდაჭერა / Support",
+      "url": "https://dwq.one/7hrq7F"
+    },
+    {
+      "id": "y2i81mrgbka",
+      "type": "link",
+      "label": "ახალი ბოტი / New Bot ",
+      "url": "https://dwq.one/nezPLu"
+    },
+    {
+      "id": "4ppftvshdne",
+      "type": "link",
+      "label": "ბოტ 24/7 / Bot 24/7",
+      "url": "https://dwq.one/AoQR4X"
+    },
+    {
+      "id": "b8gfii5mfqx",
+      "type": "link",
+      "label": "ჩანელი / Channel",
+      "url": "https://dwq.one/0yfVnM"
+    },
+    {
+      "id": "gbc54pxlhq8",
+      "type": "link",
+      "label": "სამუშაო / Work",
+      "url": "https://dwq.one/59MFot"
+    },
+    {
+      "id": "jjw1f0yzjww",
+      "type": "link",
+      "label": "გაცვლა / Exchange Bit Geo",
+      "url": "https://dwq.one/oWK1BO"
+    }
+  ],
   "footer": {
     "enabled": false,
     "text": "",
