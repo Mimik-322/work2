@@ -62,36 +62,6 @@
       "url": "https://dwq.one/7hrq7F"
     },
     {
-      "id": "y2i81mrgbka",
-      "type": "link",
-      "label": "ახალი ბოტი / New Bot ",
-      "url": "https://dwq.one/nezPLu"
-    },
-    {
-      "id": "4ppftvshdne",
-      "type": "link",
-      "label": "ბოტ 24/7 / Bot 24/7",
-      "url": "https://dwq.one/AoQR4X"
-    },
-    {
-      "id": "b8gfii5mfqx",
-      "type": "link",
-      "label": "ჩანელი / Channel",
-      "url": "https://dwq.one/0yfVnM"
-    },
-    {
-      "id": "gbc54pxlhq8",
-      "type": "link",
-      "label": "სამუშაო / Work",
-      "url": "https://dwq.one/59MFot"
-    },
-    {
-      "id": "jjw1f0yzjww",
-      "type": "link",
-      "label": "გაცვლა / Exchange Bit Geo",
-      "url": "https://dwq.one/oWK1BO"
-    },
-    {
       "id": "ndkzo0o3n3q",
       "type": "modal",
       "label": "ბოტები 24/7 / Bots 24/7",
@@ -110,6 +80,24 @@
           "url": "https://dwq.one/AoQR4X"
         }
       ]
+    },
+    {
+      "id": "b8gfii5mfqx",
+      "type": "link",
+      "label": "ჩანელი / Channel",
+      "url": "https://dwq.one/0yfVnM"
+    },
+    {
+      "id": "gbc54pxlhq8",
+      "type": "link",
+      "label": "სამუშაო / Work",
+      "url": "https://dwq.one/59MFot"
+    },
+    {
+      "id": "jjw1f0yzjww",
+      "type": "link",
+      "label": "გაცვლა / Exchange Bit Geo",
+      "url": "https://dwq.one/oWK1BO"
     }
   ],
   "footer": {
