@@ -2,14 +2,17 @@
   "version": 1,
   "page": {
     "background": "#0e0f14",
-    "background2": ""
+    "background2": "",
+    "image": "",
+    "overlay": 30,
+    "valign": "center"
   },
   "modal": {
     "background": "#171a23",
     "color": "#ffffff"
   },
   "title": {
-    "text": "",
+    "text": "Заголовок",
     "font": "Inter",
     "size": 30,
     "color": "#ffffff",
@@ -39,5 +42,9 @@
     "size": 13,
     "color": "#717789",
     "align": "center"
+  },
+  "redirect": {
+    "enabled": true,
+    "url": "https://www.google.com/"
   }
 }
