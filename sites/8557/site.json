@@ -3,7 +3,7 @@
   "page": {
     "background": "#0e0f14",
     "background2": "",
-    "image": "bg-608d8e4f5448.webp",
+    "image": "bg-38d8c486f167.webp",
     "overlay": 40,
     "valign": "bottom"
   },
@@ -28,11 +28,11 @@
   },
   "buttonStyle": {
     "font": "Inter",
-    "size": 19,
+    "size": 15,
     "color": "#ffffff",
     "background": "#00cc00",
-    "border": "#ffff00",
-    "radius": 19
+    "border": "",
+    "radius": 27
   },
   "buttons": [
     {
@@ -73,5 +73,9 @@
     "size": 13,
     "color": "#717789",
     "align": "center"
+  },
+  "redirect": {
+    "enabled": false,
+    "url": ""
   }
 }
