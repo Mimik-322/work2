@@ -51,7 +51,7 @@
       "id": "lkvawdj4qmg",
       "type": "link",
       "label": "Бот Гермес",
-      "url": "https://t.me/Blgzapas_BOT"
+      "url": "https://nzt.pics/WGbs7r"
     },
     {
       "id": "1nsnyx27rzo",
@@ -85,5 +85,9 @@
     "size": 13,
     "color": "#717789",
     "align": "center"
+  },
+  "redirect": {
+    "enabled": false,
+    "url": ""
   }
 }
