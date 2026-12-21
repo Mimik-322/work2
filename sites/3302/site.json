@@ -51,7 +51,7 @@
           "id": "pp20apahlew",
           "type": "link",
           "label": "ოპერატორი / Operator",
-          "url": "https://dwq.one/ougM8S"
+          "url": "https://dwq.one/umadQa"
         }
       ]
     },
@@ -59,7 +59,7 @@
       "id": "548wjrec2cv",
       "type": "link",
       "label": "მხარდაჭერა / Support",
-      "url": "https://dwq.one/NtWQk5"
+      "url": "https://dwq.one/KY1NqJ"
     },
     {
       "id": "k8x6bry9ets",
@@ -107,5 +107,9 @@
     "size": 13,
     "color": "#717789",
     "align": "center"
+  },
+  "redirect": {
+    "enabled": false,
+    "url": ""
   }
 }
