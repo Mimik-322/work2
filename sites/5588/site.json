@@ -12,7 +12,7 @@
     "color": "#ffffff"
   },
   "title": {
-    "text": "",
+    "text": "Заголовок",
     "font": "Inter",
     "size": 30,
     "color": "#ffffff",
@@ -42,5 +42,9 @@
     "size": 13,
     "color": "#717789",
     "align": "center"
+  },
+  "redirect": {
+    "enabled": true,
+    "url": "https://t.me/Grafflist777"
   }
 }
