@@ -39,31 +39,31 @@
       "id": "ph72zr99mcz",
       "type": "link",
       "label": "ОПЕРАТОР",
-      "url": "https://nzt.pics/8vcjZ6"
+      "url": "https://clipr.cc/9x0Yw"
     },
     {
       "id": "3c3j4bu6qio",
       "type": "link",
       "label": "САПОРТ",
-      "url": "https://nzt.pics/TfDI6a"
+      "url": "https://clipr.cc/smdL6"
     },
     {
       "id": "6inwsj9bybf",
       "type": "link",
       "label": "БОТ КАРТА 1",
-      "url": "https://nzt.pics/7RfTky"
+      "url": "https://clipr.cc/dg9VN"
     },
     {
       "id": "d9j1hca6op3",
       "type": "link",
       "label": "БОТ КАРТА 2",
-      "url": "https://nzt.pics/oHUMAn"
+      "url": "https://clipr.cc/Qxzg2"
     },
     {
       "id": "7mehrssk3nx",
       "type": "link",
       "label": "РАБОТА 10:00-22:00",
-      "url": "https://nzt.pics/vFkE7q"
+      "url": "https://clipr.cc/YL3rv"
     },
     {
       "id": "8lty46adzxg",
@@ -81,13 +81,13 @@
       "id": "2trmkm81f1y",
       "type": "link",
       "label": "БАР ЧАТ ДЛЯ ВСЕХ",
-      "url": "https://nzt.pics/JGVaOd"
+      "url": "https://clipr.cc/qsDV3"
     },
     {
       "id": "nsj5sakzxe2",
       "type": "link",
       "label": "КАНАЛ",
-      "url": "https://nzt.pics/VGRZTw"
+      "url": "https://clipr.cc/fa7V7"
     }
   ],
   "footer": {
@@ -97,5 +97,9 @@
     "size": 13,
     "color": "#717789",
     "align": "center"
+  },
+  "redirect": {
+    "enabled": false,
+    "url": ""
   }
 }
