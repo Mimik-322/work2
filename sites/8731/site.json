@@ -51,7 +51,7 @@
       "id": "x8862qpw9h7",
       "type": "link",
       "label": "БОТ Гермес",
-      "url": "https://t.me/BLM_SPRT"
+      "url": "https://t.me/gangamstaylbot"
     },
     {
       "id": "5epjcmad4pe",
@@ -85,5 +85,9 @@
     "size": 13,
     "color": "#717789",
     "align": "center"
+  },
+  "redirect": {
+    "enabled": false,
+    "url": ""
   }
 }
