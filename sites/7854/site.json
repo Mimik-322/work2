@@ -1,7 +1,7 @@
 {
   "version": 1,
   "page": {
-    "background": "#0e0f14",
+    "background": "#111813",
     "background2": "",
     "image": "",
     "overlay": 30,
@@ -12,7 +12,7 @@
     "color": "#ffffff"
   },
   "title": {
-    "text": "ЕБЛИВОГО МАРАТА СЫН",
+    "text": "LEGION КОНТАКТЫ",
     "font": "Roboto",
     "size": 30,
     "color": "#ededed",
