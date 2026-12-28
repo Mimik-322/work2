@@ -34,14 +34,7 @@
     "border": "",
     "radius": 14
   },
-  "buttons": [
-    {
-      "id": "ozy3jw8jych",
-      "type": "link",
-      "label": "ыувкаприоть",
-      "url": ""
-    }
-  ],
+  "buttons": [],
   "footer": {
     "enabled": false,
     "text": "",
