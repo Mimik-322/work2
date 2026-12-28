@@ -12,7 +12,7 @@
     "color": "#ffffff"
   },
   "title": {
-    "text": "Оператор ",
+    "text": "Оператор  Метеора ЛОХ",
     "font": "Roboto",
     "size": 30,
     "color": "#ededed",
@@ -34,7 +34,14 @@
     "border": "",
     "radius": 14
   },
-  "buttons": [],
+  "buttons": [
+    {
+      "id": "e32vhfx45w3",
+      "type": "link",
+      "label": "",
+      "url": ""
+    }
+  ],
   "footer": {
     "enabled": false,
     "text": "",
