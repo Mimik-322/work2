@@ -8,13 +8,13 @@
     "valign": "center"
   },
   "modal": {
-    "background": "#171a23",
+    "background": "#242938",
     "color": "#ffffff"
   },
   "title": {
-    "text": "𝐊𝐀𝐘𝐅𝐀𝐑𝐈𝐊 𝐒𝐇𝐎𝐏 🇲🇩",
+    "text": "𝐊𝐀𝐘𝐅𝐀𝐑𝐈𝐊 𝐒𝐇𝐎𝐏",
     "font": "Inter",
-    "size": 30,
+    "size": 43,
     "color": "#ffffff",
     "align": "center"
   },
@@ -30,11 +30,70 @@
     "font": "Inter",
     "size": 16,
     "color": "#ffffff",
-    "background": "#272c3a",
+    "background": "#405282",
     "border": "",
     "radius": 14
   },
-  "buttons": [],
+  "buttons": [
+    {
+      "id": "qxj21lgxyxw",
+      "type": "modal",
+      "label": "Операторы Продаж",
+      "title": "",
+      "buttons": [
+        {
+          "id": "2j3g4wxhr1g",
+          "type": "link",
+          "label": "Оператор Молдова",
+          "url": "https://dwq.one/nBqXgS"
+        },
+        {
+          "id": "j6odwrg00a7",
+          "type": "link",
+          "label": "Оператор ПМР",
+          "url": "https://dwq.one/Mk1VF2"
+        }
+      ]
+    },
+    {
+      "id": "2l6zrxxfxdi",
+      "type": "modal",
+      "label": "Боты 24/7",
+      "title": "",
+      "buttons": [
+        {
+          "id": "gktdxycdtis",
+          "type": "link",
+          "label": "Бот Молдова",
+          "url": "https://dwq.one/eVK44u"
+        },
+        {
+          "id": "vfg3fqft5bw",
+          "type": "link",
+          "label": "Бот ПМР",
+          "url": "https://dwq.one/UBh1fE"
+        }
+      ]
+    },
+    {
+      "id": "ii28b1m3hbg",
+      "type": "link",
+      "label": "Саппорт",
+      "url": "https://dwq.one/ZMFYqG"
+    },
+    {
+      "id": "8czyo2ekq0r",
+      "type": "link",
+      "label": "Новостной Канал",
+      "url": "https://dwq.one/6a8GtS"
+    },
+    {
+      "id": "cyzr7wel1zi",
+      "type": "link",
+      "label": "Чат Покупателей",
+      "url": "https://dwq.one/YVArQ6"
+    }
+  ],
   "footer": {
     "enabled": false,
     "text": "",
