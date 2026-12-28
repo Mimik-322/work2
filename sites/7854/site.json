@@ -12,10 +12,10 @@
     "color": "#ffffff"
   },
   "title": {
-    "text": "",
-    "font": "Inter",
+    "text": "Оператор ",
+    "font": "Roboto",
     "size": 30,
-    "color": "#ffffff",
+    "color": "#ededed",
     "align": "center"
   },
   "subtitle": {
@@ -42,5 +42,9 @@
     "size": 13,
     "color": "#717789",
     "align": "center"
+  },
+  "redirect": {
+    "enabled": false,
+    "url": ""
   }
 }
