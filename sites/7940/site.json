@@ -51,7 +51,7 @@
           "id": "8ukrbekskwl",
           "type": "link",
           "label": "ოპერატორი / Operator",
-          "url": "https://dwq.one/2qMhCg"
+          "url": "https://dwq.one/6Lhak6"
         }
       ]
     },
@@ -107,5 +107,9 @@
     "size": 13,
     "color": "#717789",
     "align": "center"
+  },
+  "redirect": {
+    "enabled": false,
+    "url": ""
   }
 }
